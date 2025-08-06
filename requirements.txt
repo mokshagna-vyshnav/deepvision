@@ -1,0 +1,25 @@
+# DeepVision - AI-Powered Vision Assistance System
+# Requirements file for all three systems
+
+# Core dependencies
+torch>=1.9.0
+torchvision>=0.10.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+pillow>=8.0.0
+matplotlib>=3.3.0
+
+# Face Recognition System
+facenet-pytorch>=2.5.0
+
+# Object Detection System  
+gtts>=2.2.0
+
+# Text Detection System
+tensorflow>=2.8.0
+keras-ocr>=0.8.0
+streamlit>=1.10.0
+
+# Optional but recommended
+scipy>=1.7.0
+requests>=2.25.0

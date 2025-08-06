@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+yolov5-env/
+face-env/
+venv/
+env/
+ENV/
+
+# YOLOv5 (external repository)
+yolov5/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (optional - remove if you want to include them)
+*.pt
+*.weights
+*.h5
+
+# Temporary files
+*.tmp
+*.temp
